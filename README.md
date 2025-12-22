@@ -1,4 +1,4 @@
-###  Google Ads Performance Dashboard (Streamlit)
+#  Google Ads Performance Dashboard (Streamlit)
 
 A clean **Google Ads Performance Dashboard** built using **Streamlit**, designed to analyze campaign data and present key marketing insights through calm, business-focused visualizations.
 
@@ -39,7 +39,7 @@ This project converts raw Google Ads data into actionable metrics such as CTR, C
 ---
 
 ## How to Run Locally
-# Install dependencies
+## Install dependencies
 bash
 pip install -r requirements.txt
 Run the app
